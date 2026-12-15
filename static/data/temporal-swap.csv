@@ -1,0 +1,5 @@
+Method,Original (%) mIoU,Original (%) SeK,Original (%) Fscd,Swapped (%) mIoU,Swapped (%) SeK,Swapped (%) Fscd,Absolute gap (pp) mIoU,Absolute gap (pp) SeK,Absolute gap (pp) Fscd,CD consistency IoU (%),CD disagreement (%),Joint SCD agreement (%)
+w/o Forward,89.39,61.47,89.46,87.73,56.76,87.76,1.66,4.71,1.70,90.81,1.73,93.71
+w/o Reverse,89.08,60.53,89.08,87.70,56.58,87.60,1.38,3.95,1.48,91.33,1.66,94.17
+w/o M-TBTT,89.41,61.55,89.49,88.36,58.53,88.42,1.05,3.02,1.07,92.19,1.49,95.20
+SemDINO,89.51,62.24,89.92,87.99,57.87,88.36,1.52,4.37,1.56,90.92,1.73,94.07
